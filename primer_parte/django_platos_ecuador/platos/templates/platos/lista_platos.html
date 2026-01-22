@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Platos Típicos del Ecuador</title>
+</head>
+<body>
+
+    <h1>Platos Típicos del Ecuador</h1>
+
+    <p>Listado de platos registrados en el sistema:</p>
+
+    <ul>
+        {% for plato in platos %}
+            <li>
+                <strong>{{ plato.nombre }}</strong><br>
+                Región: {{ plato.region }}<br>
+                Precio: ${{ plato.precio }}
+            </li>
+            <hr>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>
